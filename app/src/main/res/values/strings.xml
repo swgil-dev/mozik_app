@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Mozik</string>
+    <string name="tap_to_record">탭하여 녹음 시작</string>
+    <string name="recording">녹음 중…</string>
+    <string name="start_recording">녹음 시작</string>
+    <string name="stop_recording">녹음 중지</string>
+    <string name="recordings_title">녹음 파일</string>
+    <string name="no_recordings">녹음된 파일이 없습니다</string>
+    <string name="permission_denied">녹음 권한이 필요합니다</string>
+</resources>
